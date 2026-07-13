@@ -1,6 +1,9 @@
 # starter-tsk-convex
 
-This project was created with [Better-T-Stack](https://github.com/AmanVarshney01/create-better-t-stack), a modern TypeScript stack that combines React, TanStack Start, Convex, and more.
+## Purpose of the project
+
+This project was made to create convex projects with a modern stack. And deploy everything quickly and easily.
+
 
 ## Features
 
@@ -14,7 +17,7 @@ This project was created with [Better-T-Stack](https://github.com/AmanVarshney01
 - **Husky** - Git hooks for code quality
 - **Turborepo** - Optimized monorepo build system
 
-## Getting Started
+## 1. Getting Started
 
 First, install the dependencies:
 
@@ -22,7 +25,7 @@ First, install the dependencies:
 pnpm install
 ```
 
-## Convex Setup
+## 2. Convex Setup
 
 This project uses Convex as a backend. You'll need to set up Convex before running the app:
 
@@ -70,3 +73,7 @@ starter-tsk-convex/
 - `pnpm run dev:setup`: Setup and configure your Convex project
 - `pnpm run check-types`: Check TypeScript types across all apps
 - `pnpm run check`: Run Biome formatting and linting
+
+## Credits
+
+This project was created with [Better-T-Stack](https://github.com/AmanVarshney01/create-better-t-stack), a modern TypeScript stack that combines React, TanStack Start, Convex, and more.
